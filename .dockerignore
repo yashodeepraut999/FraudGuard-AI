@@ -1,0 +1,17 @@
+**
+!backend/
+!backend/requirements.lock
+!backend/app/
+!backend/app/**/*.py
+!ml/
+!ml/**/*.py
+!scripts/
+!scripts/*.py
+!streaming/
+!streaming/*.py
+!frontend/
+!frontend/package*.json
+!frontend/index.html
+!frontend/vite.config.js
+!frontend/src/
+!frontend/src/**

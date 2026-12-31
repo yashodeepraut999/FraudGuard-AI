@@ -1,0 +1,72 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+secrets.json
+.aws/
+.kaggle/
+kaggle.json
+
+# Python
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.ruff_cache/
+.local/
+
+# Financial datasets
+data/raw/*
+data/processed/*
+data/samples/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/samples/.gitkeep
+
+*.csv
+*.parquet
+*.xlsx
+*.zip
+
+# Trained models
+artifacts/
+*.joblib
+*.pkl
+*.h5
+*.keras
+*.onnx
+
+# MLflow
+mlruns/
+mlartifacts/
+mlflow.db
+
+# Databases
+*.db*
+*.sqlite
+*.sqlite3
+*.dump
+
+# Frontend
+node_modules/
+dist/
+.vite/
+
+# IDE configuration
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+logs/
+.ipynb_checkpoints/
